@@ -11,8 +11,8 @@ from flask import Flask
 from telebot import TeleBot, types
 from telebot.types import MessageEntity
 
-BOT_TOKEN = "8874395177:AAE0x-pdE9IMYSB-aQDwnKDNYKzGKlRuqD8"
-ADMIN_IDS = [6487899482, 6862525056]
+BOT_TOKEN = "9207509642:AAHkkiCxtMKDsiIqtZnHHkF_bWmrj3DOP14"
+ADMIN_IDS = [7110890463, 8498419947]
 
 # 📁 RENDER SAFE PATH
 DATA_FILE = os.path.join(os.getcwd(), "data.json")
